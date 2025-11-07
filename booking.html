@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking — WE School</title>
+  <link rel="stylesheet" href="booking.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <header class="one">
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">WE</div><br>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="booking.html" class="active">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul> <br><br>
+        <a href="login.html" class="cickrty">Logout</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <h1>Book Your Training</h1>
+      <p>Reserve a workshop, mentorship, or tech course at WE School.</p>
+    </div>
+  </header>
+
+  <main class="container booking-page">
+    <div class="booking-card">
+      <h2>Booking Form</h2>
+      <p class="sub">Please fill out the details below to book your session.</p>
+
+      <form class="form" method="get" action="index.html">
+        <label class="field">
+          Full Name
+          <input type="text" name="fullname" required autocomplete="name">
+        </label>
+
+        <label class="field">
+          Email
+          <input type="email" name="email" required autocomplete="email">
+        </label>
+
+        <label class="field">
+          Phone Number
+          <input type="tel" name="phone" required>
+        </label>
+
+        <label class="field">
+          Select Training
+          <select name="training" required>
+            <option value="">Choose a field</option>
+            <option value="programming">Programming</option>
+            <option value="ai">Artificial Intelligence</option>
+            <option value="iot">Internet of Things</option>
+            <option value="cyber">Cyber Security</option>
+            <option value="design">Graphic Design</option>
+          </select>
+        </label>
+
+        <label class="field">
+          Date
+          <input type="date" name="date" required>
+        </label>
+
+        <button type="submit" class="cickrty">Confirm Booking</button>
+      </form>
+    </div>
+  </main>
+  <footer class="footer">
+  <div class="container">
+    <p>© 2025 WE School | All Rights Reserved</p>
+    <div class="social-links">
+      <a href="https://github.com/mohanadmohamed24136-web" target="_blank" class="icon github">
+        <i class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://eg.linkedin.com/in/mohanad-mohamed-017146379" target="_blank" class="icon linkedin">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="https://www.facebook.com/share/1GsZr1314W/" target="_blank" class="icon facebook">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+      <a href="https://www.instagram.com/mohanad___mohamed__25?igsh=MWJ3MHdxZGloYXpjeQ==" target="_blank" class="icon instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>

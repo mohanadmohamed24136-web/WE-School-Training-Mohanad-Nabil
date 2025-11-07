@@ -1,0 +1,286 @@
+:root {
+  --we-blue: #0077ff;
+  --we-violet: #6a1b9a;
+  --white: #ffffff;
+  --text: #eaf6ff;
+  --muted: rgba(234, 246, 255, 0.8);
+}
+
+@keyframes gradientSlide {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background: linear-gradient(120deg, var(--we-blue), var(--we-violet));
+  background-size: 300% 300%;
+  animation: gradientSlide 15s ease infinite;
+  color: var(--text);
+}
+
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.5rem;
+  background: linear-gradient(90deg, var(--we-violet), var(--we-blue));
+  background-clip: var(--text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+  display: flex;
+  list-style-type: none;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-weight: 500;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cickrty {
+  background: linear-gradient(90deg, var(--we-blue), var(--we-violet));
+  color: #ffffff;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  padding-right: 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s ease;
+}
+
+.cickrty:hover {
+  transform: scale(1.05);
+}
+
+/* one */
+.one {
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background: linear-gradient(120deg, var(--we-blue), var(--we-violet), #d63384);
+  background-size: 300% 300%;
+  animation: gradientSlide 18s ease infinite;
+  color: #ffffff;
+}
+
+.one-content h1 {
+  font-size: 2.4rem;
+  margin-bottom: 8px;
+}
+
+.one-content p {
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+/* Booking Section */
+.booking-page {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking-card {
+  width: 100%;
+  max-width: 520px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.03));
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 12px 40px rgba(2, 6, 23, 0.6);
+  text-align: center;
+}
+
+.booking-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.sub {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  text-align: right;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 0.95rem;
+}
+
+input, select {
+  width: 100%;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+  outline: none;
+  transition: all 0.18s ease;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: linear-gradient(135deg, var(--we-blue), var(--we-violet));
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+select option {
+  background-color: #1a103d;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+select:hover,
+select:focus {
+  box-shadow: 0px 0px 18px rgba(106, 27, 154, 0.5);
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+input:focus, select:focus {
+  box-shadow: 0px 8px 30px rgba(0, 119, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+button.cickrty {
+  margin-top: 10px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0px 10px 30px rgba(106, 27, 154, 0.18);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+button.cickrty:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 14px 40px rgba(106, 27, 154, 0.28);
+}
+
+.footer {
+  background: linear-gradient(90deg, #6a1b9a, #0077ff);
+  text-align: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  color: #ffffff;
+  margin-top: 60px;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer p {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.social-links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.social-links .icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0077ff, #6a1b9a);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-links .icon:hover {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0px 6px 20px rgba(106, 27, 154, 0.4);
+}
+
+/* ألوان مخصصة لكل منصة */
+.icon.github { background: linear-gradient(135deg, #24292e, #4b6cb7); }
+.icon.linkedin { background: linear-gradient(135deg, #0077b5, #00b2ff); }
+.icon.facebook { background: linear-gradient(135deg, #1877f2, #00b4ff); }
+.icon.instagram { background: linear-gradient(135deg, #e1306c, #833ab4); }
+
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .booking-card {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
